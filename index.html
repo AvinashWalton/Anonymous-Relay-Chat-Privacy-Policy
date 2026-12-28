@@ -7,10 +7,8 @@
 
   <title>Privacy Policy | Anonymous Relay Chat</title>
 
-  <meta name="description" content="Read the Privacy Policy of Anonymous Relay Chat, a Telegram bot for anonymous conversations with people worldwide.">
-
-  <meta name="keywords" content="Anonymous Relay Chat, Telegram Bot, Privacy Policy, Anonymous Chat, Data Protection">
-
+  <meta name="description" content="Read the Privacy Policy of Anonymous Relay Chat, including anonymous messaging, data processing, 30-minute automatic chat expiry, and data retention.">
+  <meta name="keywords" content="Anonymous Relay Chat, Telegram Bot, Privacy Policy, Data Protection, Anonymous Chat">
   <meta name="author" content="Avinash Walton">
   <meta name="theme-color" content="#101827">
   <meta name="robots" content="index, follow">
@@ -21,7 +19,7 @@
     :root {
       color-scheme: light;
       --bg: #f4f7fb;
-      --surface: #ffffff;
+      --surface: #fff;
       --ink: #172033;
       --muted: #64748b;
       --line: #e5eaf2;
@@ -31,9 +29,7 @@
       --shadow: 0 15px 45px rgba(25,42,75,.07);
     }
 
-    * {
-      box-sizing: border-box;
-    }
+    * { box-sizing: border-box; }
 
     html {
       scroll-behavior: smooth;
@@ -53,12 +49,9 @@
       text-decoration: none;
     }
 
-    a:hover {
-      text-decoration: underline;
-    }
+    a:hover { text-decoration: underline; }
 
-    a:focus-visible,
-    button:focus-visible {
+    a:focus-visible, button:focus-visible {
       outline: 3px solid #8da5ff;
       outline-offset: 3px;
     }
@@ -157,8 +150,7 @@
       align-items: start;
     }
 
-    .sidebar,
-    .content {
+    .sidebar, .content {
       background: var(--surface);
       border: 1px solid var(--line);
       border-radius: 18px;
@@ -192,8 +184,7 @@
       font-size: 13px;
     }
 
-    .sidebar a:hover,
-    .sidebar a.active {
+    .sidebar a:hover, .sidebar a.active {
       background: var(--soft);
       color: var(--brand-dark);
       text-decoration: none;
@@ -212,6 +203,18 @@
       color: #334779;
       font-size: 14px;
       margin-bottom: 32px;
+    }
+
+    .notice p { color: #334779; }
+
+    .callout {
+      padding: 14px 17px;
+      margin: 17px 0;
+      border-left: 3px solid var(--brand);
+      background: #f8faff;
+      border-radius: 0 10px 10px 0;
+      color: #475569;
+      font-size: 14px;
     }
 
     section {
@@ -249,19 +252,7 @@
       color: #475569;
     }
 
-    li {
-      margin: 7px 0;
-    }
-
-    .callout {
-      padding: 14px 17px;
-      margin: 17px 0;
-      border-left: 3px solid var(--brand);
-      background: #f8faff;
-      border-radius: 0 10px 10px 0;
-      color: #475569;
-      font-size: 14px;
-    }
+    li { margin: 7px 0; }
 
     .contact-card {
       background: #f8faff;
@@ -272,13 +263,8 @@
       overflow-wrap: anywhere;
     }
 
-    .contact-card p {
-      margin: 7px 0;
-    }
-
-    .contact-card strong {
-      color: var(--ink);
-    }
+    .contact-card p { margin: 7px 0; }
+    .contact-card strong { color: var(--ink); }
 
     .telegram-button {
       display: inline-block;
@@ -324,14 +310,10 @@
       display: none;
     }
 
-    .back-top.visible {
-      display: block;
-    }
+    .back-top.visible { display: block; }
 
     @media(max-width:780px) {
-      .hero {
-        padding: 50px 20px 75px;
-      }
+      .hero { padding: 50px 20px 75px; }
 
       .layout {
         grid-template-columns: 1fr;
@@ -339,38 +321,25 @@
         margin-top: -32px;
       }
 
-      .sidebar {
-        position: static;
-      }
+      .sidebar { position: static; }
 
       .sidebar nav {
         flex-direction: row;
         flex-wrap: wrap;
       }
 
-      .content {
-        padding: 25px 20px;
-      }
-
-      .top-label {
-        display: none;
-      }
+      .content { padding: 25px 20px; }
+      .top-label { display: none; }
     }
 
     @media(prefers-reduced-motion:reduce) {
-      html {
-        scroll-behavior: auto;
-      }
+      html { scroll-behavior: auto; }
     }
 
     @media print {
-      body {
-        background: white;
-      }
+      body { background: white; }
 
-      .topbar,
-      .sidebar,
-      .back-top {
+      .topbar, .sidebar, .back-top {
         display: none !important;
       }
 
@@ -380,10 +349,7 @@
         padding: 20px 0;
       }
 
-      .hero p,
-      .updated {
-        color: #444;
-      }
+      .hero p, .updated { color: #444; }
 
       .layout {
         display: block;
@@ -407,7 +373,6 @@
       <span class="brand-mark" aria-hidden="true">↔</span>
       <span>Anonymous Relay Chat</span>
     </a>
-
     <span class="top-label">Privacy &amp; Transparency</span>
   </div>
 </header>
@@ -415,7 +380,6 @@
 <div class="hero" id="top">
   <div class="hero-inner">
     <span class="eyebrow">Legal · Privacy</span>
-
     <h1>Privacy Policy</h1>
 
     <p>
@@ -435,11 +399,11 @@
 
   <aside class="sidebar" aria-label="Policy navigation">
     <h2>On This Page</h2>
-
     <nav id="policy-nav">
       <a href="#overview">Overview</a>
       <a href="#information">Information We Process</a>
       <a href="#messages">Messages &amp; Media</a>
+      <a href="#expiry">30-Minute Chat Expiry</a>
       <a href="#purpose">How We Use Information</a>
       <a href="#sharing">Third-Party Services</a>
       <a href="#retention">Data Retention</a>
@@ -459,17 +423,22 @@
       <strong>Important Privacy Notice</strong>
 
       <p>
-        Anonymous Relay Chat helps hide your Telegram
-        username and phone number from your matched chat
-        partner. However, it does not make you anonymous
-        to Telegram or the Bot operator.
+        Anonymous Relay Chat is designed to help users communicate
+        without directly sharing their Telegram usernames or phone
+        numbers with matched partners through the Bot.
       </p>
 
       <p>
-        Messages sent to a Telegram bot are not Secret Chats
-        and are not end-to-end encrypted by this Bot.
-        Never share passwords, financial information,
-        login codes, or sensitive personal details.
+        This does not make you anonymous to Telegram or the Bot
+        operator. The Bot processes Telegram updates to provide
+        matchmaking and message delivery.
+      </p>
+
+      <p>
+        Messages sent to bots are not Telegram Secret Chats and
+        are not end-to-end encrypted by this service.
+        Never share passwords, financial information, login codes,
+        or sensitive personal information.
       </p>
     </div>
 
@@ -477,22 +446,22 @@
       <h2 class="section-title">1. Overview</h2>
 
       <p>
-        Anonymous Relay Chat ("the Bot", "we", "us", or
-        "our") is a Telegram-based service that allows
-        users to connect with randomly matched people
-        and exchange messages through an intermediary.
+        Anonymous Relay Chat ("the Bot", "we", "us", or "our")
+        is a Telegram-based service that allows users to connect
+        with randomly matched people and exchange messages
+        through an intermediary.
       </p>
 
       <p>
-        Our goal is to provide a simple communication
-        experience while minimizing the exposure of
-        personal contact details between chat partners.
+        Our goal is to provide a communication experience that
+        minimizes the exposure of personal contact details
+        between matched users.
       </p>
 
       <p>
-        By using the Bot, you acknowledge that certain
-        information must be processed to provide
-        matchmaking and message delivery services.
+        By using the Bot, you acknowledge that certain information
+        must be processed to provide matchmaking, communication,
+        safety, and technical services.
       </p>
     </section>
 
@@ -500,54 +469,66 @@
       <h2 class="section-title">2. Information We Process</h2>
 
       <p>
-        Depending on your interaction with the Bot,
-        we may process the following information:
+        Depending on your use of the Bot, the following
+        information may be processed:
       </p>
 
       <ul>
         <li>
           <strong>Telegram User ID:</strong>
-          A unique numeric identifier provided by
-          Telegram, used to recognize your account
-          and route messages.
+          A unique numeric identifier used to recognize your
+          account and route messages.
         </li>
 
         <li>
-          <strong>Account Status:</strong>
-          Your current status, such as idle, waiting,
-          or chatting.
+          <strong>Account and Session Status:</strong>
+          Your status, such as idle, waiting, or chatting,
+          and the identity of your current matched partner.
         </li>
 
         <li>
-          <strong>Partner Information:</strong>
-          The Telegram User ID of your currently
-          matched conversation partner.
+          <strong>Message and Media Content:</strong>
+          Text, photos, videos, voice messages, audio, stickers,
+          GIFs, documents, and other supported content you send
+          through the Bot.
         </li>
 
         <li>
-          <strong>Message Information:</strong>
-          Text and other content that you send to
-          the Bot for processing and delivery.
+          <strong>Message References:</strong>
+          Message identifiers and recipient information used
+          to track Bot-delivered copies for automatic deletion.
+        </li>
+
+        <li>
+          <strong>Block Records:</strong>
+          User IDs involved in blocking relationships and
+          the associated timestamps.
+        </li>
+
+        <li>
+          <strong>Report Records:</strong>
+          Reporter ID, reported user ID, report reason,
+          and report timestamp.
         </li>
 
         <li>
           <strong>Technical Information:</strong>
-          Limited operational and diagnostic information
+          Limited operational logs and diagnostic information
           generated when the Bot runs.
         </li>
       </ul>
 
       <div class="callout">
         <strong>Data Minimization:</strong>
-        We do not ask you to provide your Telegram
-        password, login code, or phone number.
-        Your matched partner is not intentionally
-        shown your Telegram contact details by the Bot.
+        We do not ask for your Telegram password, login code,
+        or phone number. Your matched partner is not intentionally
+        shown your Telegram contact details through the Bot.
       </div>
 
       <p>
-        The current implementation uses a local SQLite
-        database for user identification and matchmaking.
+        The current implementation uses SQLite to store user,
+        matchmaking, blocking, reporting, and message-reference
+        records.
       </p>
     </section>
 
@@ -555,44 +536,131 @@
       <h2 class="section-title">3. Messages and Media</h2>
 
       <p>
-        When you send a message to the Bot during an
-        active conversation, the Bot processes the
-        incoming message and delivers its content
-        to your matched partner.
+        When you send a message or supported media during an
+        active conversation, the Bot processes the incoming
+        Telegram update and forwards a copy to your matched
+        partner using the Telegram Bot API.
       </p>
 
       <p>
-        The initial implementation supports text-message
-        relaying. Additional media features may be
-        introduced in future versions.
+        The Bot may technically process the content of messages
+        and media required to provide the relay service.
+        Therefore, conversations should not be considered
+        confidential or inaccessible to the operator.
       </p>
 
-      <h3>Message Storage</h3>
+      <h3>Message Content and Database Storage</h3>
 
       <p>
-        The current SQLite user database is designed
-        to store account identifiers and matchmaking
-        information, not conversation transcripts.
-        Message content is processed for delivery and
-        is not intentionally written to that database.
+        The current implementation does not intentionally
+        store complete conversation transcripts or original
+        message content in its SQLite database.
+      </p>
+
+      <p>
+        However, the Bot stores references to messages it
+        successfully delivers, including recipient IDs and
+        Telegram message IDs, to attempt automatic deletion
+        when a conversation expires.
       </p>
 
       <p>
         Telegram and the infrastructure used to operate
-        the Bot may process or temporarily handle
+        the Bot may separately process or temporarily handle
         information as part of message delivery.
       </p>
 
       <div class="callout">
-        Do not assume that conversations are confidential
-        or end-to-end encrypted. The Bot operator may
-        technically access message updates delivered
-        to the Bot.
+        Do not assume that conversations are end-to-end encrypted.
+        The Bot operator may technically access message updates
+        received by the Bot.
       </div>
     </section>
 
+    <section id="expiry">
+      <h2 class="section-title">4. Automatic 30-Minute Chat Expiry</h2>
+
+      <p>
+        To limit the duration of conversations, Anonymous Relay
+        Chat uses a 30-minute session limit.
+      </p>
+
+      <h3>How It Works</h3>
+
+      <ul>
+        <li>
+          The session timer starts when two users are successfully
+          matched.
+        </li>
+
+        <li>
+          Each conversation has a maximum duration of 30 minutes.
+        </li>
+
+        <li>
+          The Bot periodically checks for expired sessions.
+        </li>
+
+        <li>
+          Once a session expires, the connection between both
+          users is ended automatically.
+        </li>
+
+        <li>
+          Both users receive a notification informing them
+          that their session has expired.
+        </li>
+
+        <li>
+          Users can start another conversation using /find.
+        </li>
+      </ul>
+
+      <h3>Automatic Message Deletion</h3>
+
+      <p>
+        The Bot records references to successfully delivered
+        message copies. When a session expires, it attempts
+        to delete those Bot-delivered copies from the recipients'
+        Telegram chats.
+      </p>
+
+      <p>
+        Message deletion is best-effort and depends on Telegram's
+        API, message availability, permissions, and operational
+        connectivity. We cannot guarantee that every copied
+        message will be deleted successfully.
+      </p>
+
+      <div class="callout">
+        <strong>Important:</strong>
+        The 30-minute expiry does not delete original messages
+        sent by users to the Bot, screenshots, downloaded files,
+        content saved by recipients, or messages outside the
+        Bot's deletion control.
+      </div>
+
+      <p>
+        The timer is based on session creation, not inactivity.
+        Sending additional messages does not restart or extend
+        the 30-minute period.
+      </p>
+
+      <p>
+        If the Bot temporarily goes offline, automatic expiry
+        processing may be delayed until the Bot becomes
+        operational again.
+      </p>
+
+      <p>
+        Ending a session manually using /stop, /next, or /block
+        ends the conversation but does not currently guarantee
+        immediate deletion of previously delivered message copies.
+      </p>
+    </section>
+
     <section id="purpose">
-      <h2 class="section-title">4. How We Use Information</h2>
+      <h2 class="section-title">5. How We Use Information</h2>
 
       <p>Information is processed for purposes including:</p>
 
@@ -600,186 +668,234 @@
         <li>Registering users and maintaining account records.</li>
         <li>Finding and matching available chat partners.</li>
         <li>Managing active conversation sessions.</li>
-        <li>Delivering messages to the correct recipient.</li>
-        <li>Processing commands such as /find, /next, and /stop.</li>
+        <li>Delivering messages and supported media.</li>
+        <li>Ending conversations after the session time limit.</li>
+        <li>Tracking Bot-delivered messages for deletion attempts.</li>
+        <li>Managing block lists and user reports.</li>
+        <li>Preventing spam, abuse, and misuse.</li>
         <li>Maintaining service availability and reliability.</li>
-        <li>Identifying technical errors and preventing misuse.</li>
-        <li>Responding to legitimate legal and safety requests.</li>
+        <li>Identifying technical errors and responding to legitimate safety requests.</li>
       </ul>
 
       <p>
-        We do not sell personal information or use
-        conversations to build advertising profiles.
+        We do not sell personal information or use conversations
+        to build advertising profiles.
       </p>
     </section>
 
     <section id="sharing">
-      <h2 class="section-title">5. Sharing and Third-Party Services</h2>
+      <h2 class="section-title">6. Sharing and Third-Party Services</h2>
 
       <p>
         We do not sell your personal information.
-        Information may be processed by or disclosed
-        to the following parties when necessary:
+        Information may be processed by or disclosed to:
       </p>
 
       <ul>
         <li>
           <strong>Matched Users:</strong>
-          The messages you choose to send are delivered
+          The messages and media you choose to send are delivered
           to your current conversation partner.
         </li>
 
         <li>
           <strong>Telegram:</strong>
-          Telegram provides the messaging platform
-          and Bot API through which the service operates.
+          Telegram provides the messaging platform and Bot API
+          through which the service operates.
         </li>
 
         <li>
           <strong>Infrastructure Providers:</strong>
-          Hosting, database, and technical service
-          providers may process information necessary
-          to operate the Bot, if such services are used.
+          Hosting and technical providers may process information
+          necessary to operate the Bot, if such services are used.
         </li>
 
         <li>
           <strong>Legal Authorities:</strong>
-          Information may be disclosed where required
-          by applicable law or valid legal process.
+          Information may be disclosed where required by
+          applicable law or valid legal process.
         </li>
       </ul>
 
       <p>
-        We cannot control how another user records,
-        screenshots, copies, or redistributes messages
-        received during a conversation.
+        We cannot control how another user records, screenshots,
+        downloads, copies, or redistributes content received
+        during a conversation.
       </p>
     </section>
 
     <section id="retention">
-      <h2 class="section-title">6. Data Retention</h2>
+      <h2 class="section-title">7. Data Retention</h2>
 
       <p>
-        We retain information only as needed for the
-        operation, maintenance, security, and legitimate
-        purposes of the service, subject to applicable law.
+        Different categories of information may be retained
+        for different periods depending on their purpose.
       </p>
 
-      <p>
-        In the current implementation, user records may
-        remain in the SQLite database even after a
-        conversation ends. These records allow the Bot
-        to recognize returning users.
-      </p>
+      <h3>Conversation Session Records</h3>
 
       <p>
-        Ending a conversation does not automatically
-        guarantee deletion of all associated records.
+        Active matchmaking and session information is maintained
+        while a conversation is active. When the 30-minute
+        session expires, the Bot clears the corresponding
+        active session information.
       </p>
 
+      <h3>Message References</h3>
+
       <p>
-        We do not currently promise a fixed automatic
-        deletion period for all records. Any future
-        changes to retention practices will be reflected
-        in this policy.
+        References to Bot-delivered messages are retained
+        until the expiry cleanup process attempts deletion
+        and removes the associated references from the database.
       </p>
+
+      <h3>User Records</h3>
+
+      <p>
+        Telegram User IDs and basic user records may remain
+        in the database after a conversation ends to support
+        returning users and service operation.
+      </p>
+
+      <h3>Block Records</h3>
+
+      <p>
+        Blocking records remain until the user chooses to
+        unblock the corresponding account or the records
+        are otherwise removed through an applicable process.
+      </p>
+
+      <h3>Report Records</h3>
+
+      <p>
+        Reports may be retained for safety review, moderation,
+        abuse prevention, and legitimate operational purposes.
+        Ending a conversation does not automatically delete
+        reports.
+      </p>
+
+      <div class="callout">
+        <strong>Important:</strong>
+        The 30-minute automatic expiry applies to conversation
+        sessions and the Bot's tracked message copies.
+        It does not mean that every category of personal
+        information is automatically deleted after 30 minutes.
+      </div>
     </section>
 
     <section id="security">
-      <h2 class="section-title">7. Data Security</h2>
+      <h2 class="section-title">8. Data Security</h2>
 
       <p>
-        We aim to use reasonable technical and
-        organizational safeguards to protect information
-        processed by the service.
+        We aim to use reasonable technical and organizational
+        safeguards to protect information processed by the service.
       </p>
 
       <ul>
-        <li>Access to operational systems should be restricted.</li>
         <li>Bot credentials should be stored securely.</li>
-        <li>Database access should be limited to authorized systems.</li>
-        <li>Operational errors should be handled carefully.</li>
+        <li>Database access should be restricted.</li>
+        <li>Administrative access should be limited to authorized persons.</li>
+        <li>Technical errors should be handled carefully.</li>
+        <li>Abuse reports and block records should be protected.</li>
       </ul>
 
       <p>
-        However, no online service or electronic
-        transmission can be guaranteed to be completely
-        secure.
+        No online service, database, or electronic transmission
+        can be guaranteed to be completely secure.
       </p>
 
       <p>
-        Users should protect their Telegram accounts
-        and avoid sharing confidential information.
+        Users should protect their Telegram accounts and
+        avoid sharing confidential information.
       </p>
     </section>
 
     <section id="rights">
-      <h2 class="section-title">8. Your Privacy Choices</h2>
+      <h2 class="section-title">9. Your Privacy Choices</h2>
 
       <p>
-        You can control your participation in the
-        service using the available Bot commands.
+        You can control your participation in the service
+        using the available Bot commands.
       </p>
 
       <ul>
         <li>
-          <strong>/stop:</strong>
-          End your current conversation or cancel
-          your matchmaking session.
+          <strong>/find:</strong>
+          Search for a random conversation partner.
         </li>
 
         <li>
           <strong>/next:</strong>
-          Leave your current partner and search
-          for another match.
+          Leave your current partner and search for another match.
         </li>
 
         <li>
-          <strong>Block the Bot:</strong>
-          Stop interacting with the Bot through Telegram.
+          <strong>/stop:</strong>
+          End your current conversation or cancel matchmaking.
+        </li>
+
+        <li>
+          <strong>/block:</strong>
+          Block your current partner and prevent future
+          mutual matching.
+        </li>
+
+        <li>
+          <strong>/blocked:</strong>
+          View your blocked users.
+        </li>
+
+        <li>
+          <strong>/unblock USER_ID:</strong>
+          Remove a user from your block list.
+        </li>
+
+        <li>
+          <strong>/report:</strong>
+          Submit a report about your current conversation partner.
         </li>
       </ul>
 
       <p>
-        You may also contact the operator to ask about
-        information associated with your Telegram User ID,
-        or to request correction or deletion where
-        applicable.
+        You may contact the operator to ask about information
+        associated with your Telegram User ID or request
+        correction or deletion where applicable.
       </p>
 
       <p>
         Requests may require account verification.
-        Certain information may need to be retained
-        where required by law or for legitimate
-        security purposes.
+        Certain information may need to be retained where
+        required by law or for legitimate safety purposes.
       </p>
     </section>
 
     <section id="children">
-      <h2 class="section-title">9. Children's Privacy</h2>
+      <h2 class="section-title">10. Children's Privacy</h2>
 
       <p>
-        Anonymous Relay Chat is not designed for children.
-        You must meet the minimum age required by
-        Telegram and the applicable laws in your country
-        to use the service.
+        Anonymous Relay Chat is not specifically designed
+        for children.
       </p>
 
       <p>
-        We do not knowingly seek to collect personal
-        information from children who are not permitted
-        to use the service.
+        You must meet the minimum age required by Telegram
+        and applicable laws in your country to use the service.
       </p>
 
       <p>
-        If you believe a child has provided personal
-        information through the Bot in violation of
-        applicable requirements, please contact us.
+        We do not knowingly seek to collect personal information
+        from children who are not permitted to use the service.
+      </p>
+
+      <p>
+        If you believe a child has provided personal information
+        through the Bot in violation of applicable requirements,
+        please contact us.
       </p>
     </section>
 
     <section id="international">
-      <h2 class="section-title">10. International Users</h2>
+      <h2 class="section-title">11. International Users</h2>
 
       <p>
         Anonymous Relay Chat may be accessed by users
@@ -788,9 +904,9 @@
 
       <p>
         Depending on the location of the Bot operator,
-        Telegram, and infrastructure providers,
-        information may be processed in countries
-        other than your country of residence.
+        Telegram, and infrastructure providers, information
+        may be processed in countries other than your
+        country of residence.
       </p>
 
       <p>
@@ -802,13 +918,12 @@
     </section>
 
     <section id="telegram">
-      <h2 class="section-title">11. Telegram Platform</h2>
+      <h2 class="section-title">12. Telegram Platform</h2>
 
       <p>
-        Anonymous Relay Chat operates using Telegram's
-        Bot API. Your interaction with Telegram is
-        separately governed by Telegram's own policies
-        and terms.
+        Anonymous Relay Chat operates using Telegram's Bot API.
+        Your interaction with Telegram is separately governed
+        by Telegram's own policies and terms.
       </p>
 
       <p>
@@ -821,19 +936,18 @@
       </p>
 
       <p>
-        We do not control Telegram's independent
-        processing of account information or its
-        platform infrastructure.
+        We do not control Telegram's independent processing
+        of account information or its platform infrastructure.
       </p>
     </section>
 
     <section id="changes">
-      <h2 class="section-title">12. Changes to This Policy</h2>
+      <h2 class="section-title">13. Changes to This Policy</h2>
 
       <p>
         We may revise this Privacy Policy as the Bot's
-        functionality, infrastructure, or legal
-        requirements change.
+        functionality, infrastructure, or legal requirements
+        change.
       </p>
 
       <p>
@@ -842,19 +956,17 @@
       </p>
 
       <p>
-        We encourage users to review this page
-        periodically.
+        We encourage users to review this page periodically.
       </p>
     </section>
 
     <section id="contact">
-      <h2 class="section-title">13. Contact Us</h2>
+      <h2 class="section-title">14. Contact Us</h2>
 
       <p>
-        If you have questions, privacy concerns, or
-        requests relating to this policy or information
-        processed by Anonymous Relay Chat, contact
-        the service operator.
+        If you have questions, privacy concerns, or requests
+        relating to this policy or information processed
+        by Anonymous Relay Chat, contact the service operator.
       </p>
 
       <div class="contact-card">
@@ -928,11 +1040,9 @@
 </button>
 
 <script>
-  // Automatically update the copyright year.
   document.getElementById("year").textContent =
     new Date().getFullYear();
 
-  // Back-to-top functionality.
   const backTop = document.getElementById("backTop");
 
   window.addEventListener("scroll", () => {
@@ -949,7 +1059,6 @@
     });
   });
 
-  // Highlight the currently visible policy section.
   const sections = document.querySelectorAll(
     "article section"
   );
@@ -973,9 +1082,7 @@
           }
         });
       },
-      {
-        rootMargin: "-15% 0px -70% 0px"
-      }
+      { rootMargin: "-15% 0px -70% 0px" }
     );
 
     sections.forEach((section) => {
