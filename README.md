@@ -91,7 +91,7 @@ Your privacy matters.
 
 Please read our Privacy Policy to understand how user information and messages are handled.
 
-👉 **[Read Our Privacy Policy](privacy-policy.html)**
+👉 **[Read Our Privacy Policy](https://avinashwalton.github.io/Anonymous-Relay-Chat-Privacy-Policy/)**
 
 ## ⚠️ Community Guidelines
 
