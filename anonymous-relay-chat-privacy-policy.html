@@ -1,11 +1,22 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Privacy Policy for Anonymous Relay Chat, a Telegram bot that connects people for anonymous conversations.">
-  <meta name="theme-color" content="#101827">
+
   <title>Privacy Policy | Anonymous Relay Chat</title>
+
+  <meta name="description" content="Read the Privacy Policy of Anonymous Relay Chat, a Telegram bot for anonymous conversations with people worldwide.">
+
+  <meta name="keywords" content="Anonymous Relay Chat, Telegram Bot, Privacy Policy, Anonymous Chat, Data Protection">
+
+  <meta name="author" content="Avinash Walton">
+  <meta name="theme-color" content="#101827">
+  <meta name="robots" content="index, follow">
+
+  <link rel="canonical" href="https://avinashwalton.github.io/Anonymous-Relay-Chat-Privacy-Policy/">
+
   <style>
     :root {
       color-scheme: light;
@@ -17,300 +28,961 @@
       --brand: #315efb;
       --brand-dark: #2448ce;
       --soft: #edf2ff;
-      --shadow: 0 18px 55px rgba(25, 42, 75, .08);
+      --shadow: 0 15px 45px rgba(25,42,75,.07);
     }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 25px;
+    }
+
     body {
       margin: 0;
       background: var(--bg);
       color: var(--ink);
-      font: 16px/1.7 Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font: 16px/1.75 Inter, system-ui, -apple-system,
+        BlinkMacSystemFont, "Segoe UI", sans-serif;
     }
-    a { color: var(--brand); text-decoration: none; }
-    a:hover { text-decoration: underline; }
+
+    a {
+      color: var(--brand);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    a:focus-visible,
+    button:focus-visible {
+      outline: 3px solid #8da5ff;
+      outline-offset: 3px;
+    }
+
     .topbar {
       background: #101827;
-      color: #fff;
-      padding: 16px 24px;
+      color: white;
+      padding: 15px 22px;
     }
+
     .topbar-inner {
-      max-width: 1080px;
+      max-width: 1100px;
       margin: auto;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 16px;
+      gap: 15px;
     }
-    .brand { display: flex; align-items: center; gap: 11px; font-weight: 750; letter-spacing: -.02em; }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      font-weight: 750;
+      color: white;
+      letter-spacing: -.4px;
+    }
+
     .brand-mark {
-      display: grid; place-items: center; width: 36px; height: 36px;
-      border-radius: 11px; background: linear-gradient(135deg, #6485ff, #315efb);
-      font-size: 18px;
+      display: grid;
+      place-items: center;
+      width: 39px;
+      height: 39px;
+      border-radius: 12px;
+      background: linear-gradient(135deg,#6485ff,#315efb);
+      font-size: 21px;
     }
-    .top-label { color: #b8c4d8; font-size: 13px; }
+
+    .top-label {
+      color: #b8c4d8;
+      font-size: 13px;
+    }
+
     .hero {
-      background: radial-gradient(circle at 80% 10%, rgba(94, 125, 255, .28), transparent 32%), #101827;
-      color: #fff; padding: 66px 24px 92px;
+      background:
+        radial-gradient(circle at 80% 10%,
+        rgba(94,125,255,.3), transparent 35%),
+        #101827;
+      color: white;
+      padding: 70px 24px 100px;
     }
-    .hero-inner { max-width: 1080px; margin: auto; }
+
+    .hero-inner {
+      max-width: 1100px;
+      margin: auto;
+    }
+
     .eyebrow {
-      display: inline-block; padding: 6px 11px; border: 1px solid rgba(255,255,255,.2);
-      border-radius: 999px; color: #d5def5; font-size: 12px; font-weight: 700;
-      letter-spacing: .09em; text-transform: uppercase;
+      display: inline-block;
+      padding: 6px 12px;
+      border: 1px solid #ffffff35;
+      border-radius: 30px;
+      color: #d5def5;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
     }
-    h1 { margin: 18px 0 12px; font-size: clamp(36px, 6vw, 56px); line-height: 1.08; letter-spacing: -.045em; }
-    .hero p { max-width: 680px; margin: 0; color: #c7d1e2; font-size: 18px; }
-    .updated { margin-top: 22px; color: #9eacc2; font-size: 13px; }
-    .layout {
-      max-width: 1080px; margin: -42px auto 70px; padding: 0 24px;
-      display: grid; grid-template-columns: 245px minmax(0, 1fr); gap: 24px; align-items: start;
+
+    h1 {
+      margin: 20px 0 12px;
+      font-size: clamp(36px,6vw,58px);
+      line-height: 1.1;
+      letter-spacing: -2px;
     }
-    .sidebar, .content {
-      background: var(--surface); border: 1px solid var(--line); border-radius: 18px; box-shadow: var(--shadow);
-    }
-    .sidebar { padding: 20px; position: sticky; top: 20px; }
-    .sidebar h2 { margin: 0 0 12px; font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: .1em; }
-    .sidebar a { display: block; padding: 7px 9px; margin: 2px 0; border-radius: 8px; color: #475569; font-size: 13px; }
-    .sidebar a:hover, .sidebar a.active { background: var(--soft); color: var(--brand-dark); text-decoration: none; }
-    .content { padding: clamp(24px, 5vw, 48px); }
-    .notice {
-      padding: 17px 19px; background: var(--soft); border: 1px solid #dce5ff;
-      border-radius: 12px; color: #334779; font-size: 14px; margin-bottom: 30px;
-    }
-    section { padding: 0 0 27px; margin: 0 0 27px; border-bottom: 1px solid var(--line); scroll-margin-top: 24px; }
-    section:last-of-type { border-bottom: 0; margin-bottom: 0; padding-bottom: 0; }
-    h2.section-title { margin: 0 0 12px; font-size: 22px; letter-spacing: -.025em; line-height: 1.3; }
-    p { margin: 9px 0; color: #475569; }
-    ul { margin: 10px 0; padding-left: 22px; color: #475569; }
-    li { margin: 6px 0; }
-    .callout {
-      border-left: 3px solid var(--brand); background: #f8faff;
-      padding: 13px 16px; border-radius: 0 10px 10px 0; margin: 14px 0;
-    }
-    .placeholder {
-      display: inline-block; padding: 1px 6px; border-radius: 5px;
-      background: #fff4d6; color: #805b00; font-weight: 650;
-    }
-    .contact-card {
-      background: #f8faff; border: 1px solid var(--line); border-radius: 13px;
-      padding: 18px; margin-top: 14px;
-    }
-    .contact-card p { margin: 4px 0; }
-    .footer {
-      max-width: 1080px; margin: 0 auto 35px; padding: 0 24px;
-      display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap;
-      color: var(--muted); font-size: 13px;
-    }
-    .back-top {
-      position: fixed; right: 22px; bottom: 22px; width: 43px; height: 43px;
-      border: 0; border-radius: 50%; color: #fff; background: var(--brand);
-      box-shadow: 0 8px 24px rgba(49,94,251,.3); cursor: pointer; display: none;
+
+    .hero p {
+      max-width: 700px;
+      color: #c7d1e2;
       font-size: 18px;
     }
-    .back-top.visible { display: block; }
-    @media (max-width: 780px) {
-      .hero { padding: 48px 20px 75px; }
-      .layout { grid-template-columns: 1fr; margin-top: -32px; padding: 0 16px; }
-      .sidebar { position: static; }
-      .sidebar nav { display: flex; flex-wrap: wrap; gap: 3px; }
-      .sidebar a { padding: 6px 8px; }
-      .content { padding: 25px 21px; }
-      .topbar { padding: 13px 18px; }
-      .top-label { display: none; }
+
+    .updated {
+      margin-top: 22px;
+      color: #9eacc2;
+      font-size: 13px;
     }
+
+    .layout {
+      max-width: 1100px;
+      margin: -45px auto 70px;
+      padding: 0 22px;
+      display: grid;
+      grid-template-columns: 245px minmax(0,1fr);
+      gap: 25px;
+      align-items: start;
+    }
+
+    .sidebar,
+    .content {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .sidebar {
+      padding: 20px;
+      position: sticky;
+      top: 20px;
+    }
+
+    .sidebar h2 {
+      margin: 0 0 13px;
+      color: var(--muted);
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+
+    .sidebar nav {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .sidebar a {
+      padding: 7px 10px;
+      border-radius: 8px;
+      color: #475569;
+      font-size: 13px;
+    }
+
+    .sidebar a:hover,
+    .sidebar a.active {
+      background: var(--soft);
+      color: var(--brand-dark);
+      text-decoration: none;
+    }
+
+    .content {
+      padding: clamp(24px,5vw,48px);
+      min-width: 0;
+    }
+
+    .notice {
+      padding: 18px;
+      background: var(--soft);
+      border: 1px solid #dce5ff;
+      border-radius: 12px;
+      color: #334779;
+      font-size: 14px;
+      margin-bottom: 32px;
+    }
+
+    section {
+      padding-bottom: 28px;
+      margin-bottom: 28px;
+      border-bottom: 1px solid var(--line);
+      scroll-margin-top: 25px;
+    }
+
+    section:last-child {
+      border: 0;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+
+    h2.section-title {
+      margin: 0 0 13px;
+      font-size: 22px;
+      line-height: 1.4;
+      letter-spacing: -.5px;
+    }
+
+    h3 {
+      margin: 18px 0 7px;
+      font-size: 16px;
+    }
+
+    p {
+      margin: 10px 0;
+      color: #475569;
+    }
+
+    ul {
+      padding-left: 23px;
+      color: #475569;
+    }
+
+    li {
+      margin: 7px 0;
+    }
+
+    .callout {
+      padding: 14px 17px;
+      margin: 17px 0;
+      border-left: 3px solid var(--brand);
+      background: #f8faff;
+      border-radius: 0 10px 10px 0;
+      color: #475569;
+      font-size: 14px;
+    }
+
+    .contact-card {
+      background: #f8faff;
+      border: 1px solid var(--line);
+      border-radius: 13px;
+      padding: 20px;
+      margin-top: 18px;
+      overflow-wrap: anywhere;
+    }
+
+    .contact-card p {
+      margin: 7px 0;
+    }
+
+    .contact-card strong {
+      color: var(--ink);
+    }
+
+    .telegram-button {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 10px 18px;
+      background: var(--brand);
+      color: white;
+      border-radius: 9px;
+      font-size: 14px;
+      font-weight: 650;
+    }
+
+    .telegram-button:hover {
+      background: var(--brand-dark);
+      text-decoration: none;
+    }
+
+    .footer {
+      max-width: 1100px;
+      margin: 0 auto 30px;
+      padding: 0 22px;
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+      flex-wrap: wrap;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .back-top {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      width: 45px;
+      height: 45px;
+      border: 0;
+      border-radius: 50%;
+      background: var(--brand);
+      color: white;
+      cursor: pointer;
+      font-size: 20px;
+      box-shadow: 0 8px 24px #315efb45;
+      display: none;
+    }
+
+    .back-top.visible {
+      display: block;
+    }
+
+    @media(max-width:780px) {
+      .hero {
+        padding: 50px 20px 75px;
+      }
+
+      .layout {
+        grid-template-columns: 1fr;
+        padding: 0 15px;
+        margin-top: -32px;
+      }
+
+      .sidebar {
+        position: static;
+      }
+
+      .sidebar nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+      }
+
+      .content {
+        padding: 25px 20px;
+      }
+
+      .top-label {
+        display: none;
+      }
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+    }
+
     @media print {
-      body { background: #fff; }
-      .topbar, .sidebar, .back-top { display: none !important; }
-      .hero { background: #fff; color: #111; padding: 20px 0 35px; }
-      .hero p, .updated { color: #444; }
-      .layout { display: block; margin: 0 auto; padding: 0; }
-      .content { box-shadow: none; border: 0; padding: 0; }
-      a { color: inherit; text-decoration: none; }
+      body {
+        background: white;
+      }
+
+      .topbar,
+      .sidebar,
+      .back-top {
+        display: none !important;
+      }
+
+      .hero {
+        background: white;
+        color: black;
+        padding: 20px 0;
+      }
+
+      .hero p,
+      .updated {
+        color: #444;
+      }
+
+      .layout {
+        display: block;
+        margin: 0;
+        padding: 0;
+      }
+
+      .content {
+        border: 0;
+        box-shadow: none;
+      }
     }
   </style>
 </head>
-<body>
-  <header class="topbar">
-    <div class="topbar-inner">
-      <div class="brand"><span class="brand-mark" aria-hidden="true">↔</span><span>Anonymous Relay Chat</span></div>
-      <span class="top-label">Privacy &amp; Transparency</span>
-    </div>
-  </header>
 
-  <div class="hero">
-    <div class="hero-inner">
-      <span class="eyebrow">Legal · Privacy</span>
-      <h1>Privacy Policy</h1>
-      <p>This policy explains what information Anonymous Relay Chat processes, how it is used, and the choices available to you when you use our Telegram bot.</p>
-      <div class="updated">Effective date: December 28, 2026 · Last updated: December 28, 2026</div>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#top" aria-label="Anonymous Relay Chat home">
+      <span class="brand-mark" aria-hidden="true">↔</span>
+      <span>Anonymous Relay Chat</span>
+    </a>
+
+    <span class="top-label">Privacy &amp; Transparency</span>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <div class="hero-inner">
+    <span class="eyebrow">Legal · Privacy</span>
+
+    <h1>Privacy Policy</h1>
+
+    <p>
+      Your privacy matters. Learn how Anonymous Relay Chat
+      processes information, protects your communication,
+      and handles your data when you use our Telegram bot.
+    </p>
+
+    <div class="updated">
+      Effective Date: December 28, 2026
+      · Last Updated: December 28, 2026
     </div>
   </div>
+</div>
 
-  <main class="layout">
-    <aside class="sidebar" aria-label="Policy navigation">
-      <h2>On this page</h2>
-      <nav id="policy-nav">
-        <a href="#overview">Overview</a>
-        <a href="#information">Information we process</a>
-        <a href="#messages">Messages and media</a>
-        <a href="#use">How we use information</a>
-        <a href="#sharing">Sharing and third parties</a>
-        <a href="#retention">Data retention</a>
-        <a href="#security">Security</a>
-        <a href="#choices">Your choices</a>
-        <a href="#children">Children's privacy</a>
-        <a href="#international">International users</a>
-        <a href="#changes">Policy changes</a>
-        <a href="#contact">Contact</a>
-      </nav>
-    </aside>
+<main class="layout">
 
-    <article class="content">
-      <div class="notice">
-        <strong>Important:</strong> Anonymous Relay Chat is designed to hide your Telegram contact details from your chat partner. It does not make you anonymous to Telegram or to the bot operator. Please do not share passwords, financial details, precise location, or other sensitive information in conversations.
+  <aside class="sidebar" aria-label="Policy navigation">
+    <h2>On This Page</h2>
+
+    <nav id="policy-nav">
+      <a href="#overview">Overview</a>
+      <a href="#information">Information We Process</a>
+      <a href="#messages">Messages &amp; Media</a>
+      <a href="#purpose">How We Use Information</a>
+      <a href="#sharing">Third-Party Services</a>
+      <a href="#retention">Data Retention</a>
+      <a href="#security">Data Security</a>
+      <a href="#rights">Your Privacy Choices</a>
+      <a href="#children">Children's Privacy</a>
+      <a href="#international">International Users</a>
+      <a href="#telegram">Telegram Platform</a>
+      <a href="#changes">Policy Updates</a>
+      <a href="#contact">Contact Us</a>
+    </nav>
+  </aside>
+
+  <article class="content">
+
+    <div class="notice">
+      <strong>Important Privacy Notice</strong>
+
+      <p>
+        Anonymous Relay Chat helps hide your Telegram
+        username and phone number from your matched chat
+        partner. However, it does not make you anonymous
+        to Telegram or the Bot operator.
+      </p>
+
+      <p>
+        Messages sent to a Telegram bot are not Secret Chats
+        and are not end-to-end encrypted by this Bot.
+        Never share passwords, financial information,
+        login codes, or sensitive personal details.
+      </p>
+    </div>
+
+    <section id="overview">
+      <h2 class="section-title">1. Overview</h2>
+
+      <p>
+        Anonymous Relay Chat ("the Bot", "we", "us", or
+        "our") is a Telegram-based service that allows
+        users to connect with randomly matched people
+        and exchange messages through an intermediary.
+      </p>
+
+      <p>
+        Our goal is to provide a simple communication
+        experience while minimizing the exposure of
+        personal contact details between chat partners.
+      </p>
+
+      <p>
+        By using the Bot, you acknowledge that certain
+        information must be processed to provide
+        matchmaking and message delivery services.
+      </p>
+    </section>
+
+    <section id="information">
+      <h2 class="section-title">2. Information We Process</h2>
+
+      <p>
+        Depending on your interaction with the Bot,
+        we may process the following information:
+      </p>
+
+      <ul>
+        <li>
+          <strong>Telegram User ID:</strong>
+          A unique numeric identifier provided by
+          Telegram, used to recognize your account
+          and route messages.
+        </li>
+
+        <li>
+          <strong>Account Status:</strong>
+          Your current status, such as idle, waiting,
+          or chatting.
+        </li>
+
+        <li>
+          <strong>Partner Information:</strong>
+          The Telegram User ID of your currently
+          matched conversation partner.
+        </li>
+
+        <li>
+          <strong>Message Information:</strong>
+          Text and other content that you send to
+          the Bot for processing and delivery.
+        </li>
+
+        <li>
+          <strong>Technical Information:</strong>
+          Limited operational and diagnostic information
+          generated when the Bot runs.
+        </li>
+      </ul>
+
+      <div class="callout">
+        <strong>Data Minimization:</strong>
+        We do not ask you to provide your Telegram
+        password, login code, or phone number.
+        Your matched partner is not intentionally
+        shown your Telegram contact details by the Bot.
       </div>
 
-      <section id="overview">
-        <h2 class="section-title">1. Overview</h2>
-        <p>Anonymous Relay Chat ("the Bot", "we", "us", or "our") is a Telegram bot that helps users connect with randomly matched people and exchange messages through the Bot.</p>
-        <p>When you use the Bot, Telegram provides certain account and message information to the Bot so that it can operate. We process only the information needed to provide and maintain the service, as described below.</p>
-      </section>
+      <p>
+        The current implementation uses a local SQLite
+        database for user identification and matchmaking.
+      </p>
+    </section>
 
-      <section id="information">
-        <h2 class="section-title">2. Information We Process</h2>
-        <p>Depending on how you use the Bot and which features are enabled, we may process:</p>
-        <ul>
-          <li><strong>Telegram user ID:</strong> A numeric identifier supplied by Telegram, used to recognize your Bot account and route messages to your current chat partner.</li>
-          <li><strong>Conversation status:</strong> Whether you are idle, waiting for a match, or chatting, along with the Telegram user ID of your current partner.</li>
-          <li><strong>Basic Telegram update data:</strong> Information Telegram sends when you interact with the Bot, such as the command or message content needed to respond or relay a message.</li>
-          <li><strong>Technical and diagnostic information:</strong> Limited error or operational logs may be generated to diagnose failures and protect the service.</li>
-        </ul>
-        <p>We do not ask you to provide your phone number, Telegram password, or Telegram login code. Your Telegram username and phone number are not intentionally displayed to your matched partner by the Bot.</p>
-        <div class="callout"><strong>Current implementation note:</strong> The initial version of the Bot uses a local SQLite database to store Telegram user IDs and matching status. If the service is later moved to another hosting or database provider, this policy should be updated to reflect that change.</div>
-      </section>
+    <section id="messages">
+      <h2 class="section-title">3. Messages and Media</h2>
 
-      <section id="messages">
-        <h2 class="section-title">3. Messages and Media</h2>
-        <p>When you send a message to the Bot while connected to a partner, the Bot processes that message and forwards its content to that partner. The Bot may therefore receive message text and, if media relay features are enabled, media-related Telegram data.</p>
-        <p>The initial text-only implementation is designed to relay messages without saving their conversation contents in the SQLite user database. However, Telegram processes messages on its own platform, and operational logs, hosting infrastructure, or future features may handle limited data differently.</p>
-        <p>Do not assume that conversations are end-to-end encrypted by this Bot. Messages sent to a Telegram bot are not Secret Chats, and the Bot operator may technically be able to access updates delivered to the Bot.</p>
-      </section>
+      <p>
+        When you send a message to the Bot during an
+        active conversation, the Bot processes the
+        incoming message and delivers its content
+        to your matched partner.
+      </p>
 
-      <section id="use">
-        <h2 class="section-title">4. How We Use Information</h2>
-        <p>We use processed information for the following purposes:</p>
-        <ul>
-          <li>Registering your use of the Bot and maintaining your session.</li>
-          <li>Finding and connecting available chat partners.</li>
-          <li>Delivering messages to the correct chat partner.</li>
-          <li>Ending or changing a match when you use commands such as <code>/stop</code> or <code>/next</code>.</li>
-          <li>Maintaining reliability, troubleshooting errors, and preventing misuse.</li>
-          <li>Responding to legitimate safety, legal, or support requests.</li>
-        </ul>
-        <p>We do not use your conversations to sell advertising profiles.</p>
-      </section>
+      <p>
+        The initial implementation supports text-message
+        relaying. Additional media features may be
+        introduced in future versions.
+      </p>
 
-      <section id="sharing">
-        <h2 class="section-title">5. Sharing and Third-Party Services</h2>
-        <p>We do not sell your personal information. Information may be processed or disclosed in these limited circumstances:</p>
-        <ul>
-          <li><strong>Your matched partner:</strong> The messages and media you choose to send are delivered to your current partner. Do not include information you would not want that person to receive.</li>
-          <li><strong>Telegram:</strong> The Bot operates on Telegram's platform. Your use is also subject to <a href="https://telegram.org/privacy" target="_blank" rel="noopener noreferrer">Telegram's Privacy Policy</a> and its platform terms.</li>
-          <li><strong>Infrastructure providers:</strong> If the Bot is hosted on a third-party server or uses external database or monitoring services, those providers may process data necessary to operate the service.</li>
-          <li><strong>Legal and safety reasons:</strong> Information may be disclosed where required by applicable law or where reasonably necessary to protect users, the service, or the public.</li>
-        </ul>
-        <p>We do not control how another user records, copies, screenshots, or redistributes information they receive.</p>
-      </section>
+      <h3>Message Storage</h3>
 
-      <section id="retention">
-        <h2 class="section-title">6. Data Retention</h2>
-        <p>Matching information is retained as needed to operate the Bot and maintain active sessions. In the current implementation, user records may remain in the SQLite database after a chat ends so the Bot can recognize returning users.</p>
-        <p>We do not currently promise automatic deletion of all user records after a fixed period. Diagnostic logs, if enabled, may be retained for a limited period needed for troubleshooting and security. Retention practices may change as the service develops; this policy will be updated when material changes are made.</p>
-      </section>
+      <p>
+        The current SQLite user database is designed
+        to store account identifiers and matchmaking
+        information, not conversation transcripts.
+        Message content is processed for delivery and
+        is not intentionally written to that database.
+      </p>
 
-      <section id="security">
-        <h2 class="section-title">7. Security</h2>
-        <p>We use reasonable technical and organizational measures appropriate to the scale and nature of the service. No online service, messaging system, or data transmission can be guaranteed to be completely secure.</p>
-        <ul>
-          <li>Keep your Telegram account secure and enable Telegram's available account protections.</li>
-          <li>Never share login codes, passwords, payment information, or sensitive personal details with strangers.</li>
-          <li>Use <code>/stop</code> to end a conversation if you feel uncomfortable.</li>
-        </ul>
-      </section>
+      <p>
+        Telegram and the infrastructure used to operate
+        the Bot may process or temporarily handle
+        information as part of message delivery.
+      </p>
 
-      <section id="choices">
-        <h2 class="section-title">8. Your Choices and Requests</h2>
-        <p>You can stop using the Bot at any time by sending <code>/stop</code> and can stop interacting with it by blocking it on Telegram. Ending a chat changes your matching status; it does not necessarily delete every record associated with your Bot account.</p>
-        <p>For questions or requests about information associated with your Telegram user ID, contact us using the details below. We may need to verify that a request comes from the relevant account and may retain information where required by law or for legitimate security purposes.</p>
-      </section>
+      <div class="callout">
+        Do not assume that conversations are confidential
+        or end-to-end encrypted. The Bot operator may
+        technically access message updates delivered
+        to the Bot.
+      </div>
+    </section>
 
-      <section id="children">
-        <h2 class="section-title">9. Children's Privacy</h2>
-        <p>The Bot is not designed for children. Do not use the Bot if you are below the minimum age required to use Telegram or if use of this service is not permitted for your age under the laws that apply to you. We do not knowingly seek to collect personal information from children.</p>
-      </section>
+    <section id="purpose">
+      <h2 class="section-title">4. How We Use Information</h2>
 
-      <section id="international">
-        <h2 class="section-title">10. International Users</h2>
-        <p>The Bot may be used by people in different countries. Depending on where the Bot operator and its hosting or infrastructure providers are located, information may be processed in countries other than your own. Data protection laws and rights may differ by location.</p>
-      </section>
+      <p>Information is processed for purposes including:</p>
 
-      <section id="changes">
-        <h2 class="section-title">11. Changes to This Policy</h2>
-        <p>We may update this Privacy Policy as the Bot's features, infrastructure, or legal requirements change. The revised policy will be published at this page with an updated "Last updated" date. Your continued use of the Bot after an update means you have had an opportunity to review the revised policy.</p>
-      </section>
+      <ul>
+        <li>Registering users and maintaining account records.</li>
+        <li>Finding and matching available chat partners.</li>
+        <li>Managing active conversation sessions.</li>
+        <li>Delivering messages to the correct recipient.</li>
+        <li>Processing commands such as /find, /next, and /stop.</li>
+        <li>Maintaining service availability and reliability.</li>
+        <li>Identifying technical errors and preventing misuse.</li>
+        <li>Responding to legitimate legal and safety requests.</li>
+      </ul>
 
-      <section id="contact">
-        <h2 class="section-title">12. Contact Us</h2>
-        <p>For privacy questions, data requests, or concerns about this policy, contact the Bot operator:</p>
-        <div class="contact-card">
-          <p><strong>Service:</strong> Anonymous Relay Chat</p>
-          <p><strong>Operator:</strong> <span class="placeholder">Avinash Walton</span></p>
-          <p><strong>Privacy contact:</strong> <span class="placeholder">avinashwalton@gmail.com</span></p>
-          <p><strong>Website:</strong> <span class="placeholder">https://linktr.ee/AvinashWalton</span></p>
-        </div>
-      </section>
-    </article>
-  </main>
+      <p>
+        We do not sell personal information or use
+        conversations to build advertising profiles.
+      </p>
+    </section>
 
-  <footer class="footer">
-    <span>© <span id="year">2026</span> Anonymous Relay Chat. All rights reserved.</span>
-    <span>Privacy Policy</span>
-  </footer>
+    <section id="sharing">
+      <h2 class="section-title">5. Sharing and Third-Party Services</h2>
 
-  <button class="back-top" id="backTop" type="button" aria-label="Back to top">↑</button>
+      <p>
+        We do not sell your personal information.
+        Information may be processed by or disclosed
+        to the following parties when necessary:
+      </p>
 
-  <script>
-    // Update the footer year automatically.
-    document.getElementById("year").textContent = new Date().getFullYear();
+      <ul>
+        <li>
+          <strong>Matched Users:</strong>
+          The messages you choose to send are delivered
+          to your current conversation partner.
+        </li>
 
-    // Show the back-to-top button after scrolling.
-    const backTop = document.getElementById("backTop");
-    window.addEventListener("scroll", () => {
-      backTop.classList.toggle("visible", window.scrollY > 450);
+        <li>
+          <strong>Telegram:</strong>
+          Telegram provides the messaging platform
+          and Bot API through which the service operates.
+        </li>
+
+        <li>
+          <strong>Infrastructure Providers:</strong>
+          Hosting, database, and technical service
+          providers may process information necessary
+          to operate the Bot, if such services are used.
+        </li>
+
+        <li>
+          <strong>Legal Authorities:</strong>
+          Information may be disclosed where required
+          by applicable law or valid legal process.
+        </li>
+      </ul>
+
+      <p>
+        We cannot control how another user records,
+        screenshots, copies, or redistributes messages
+        received during a conversation.
+      </p>
+    </section>
+
+    <section id="retention">
+      <h2 class="section-title">6. Data Retention</h2>
+
+      <p>
+        We retain information only as needed for the
+        operation, maintenance, security, and legitimate
+        purposes of the service, subject to applicable law.
+      </p>
+
+      <p>
+        In the current implementation, user records may
+        remain in the SQLite database even after a
+        conversation ends. These records allow the Bot
+        to recognize returning users.
+      </p>
+
+      <p>
+        Ending a conversation does not automatically
+        guarantee deletion of all associated records.
+      </p>
+
+      <p>
+        We do not currently promise a fixed automatic
+        deletion period for all records. Any future
+        changes to retention practices will be reflected
+        in this policy.
+      </p>
+    </section>
+
+    <section id="security">
+      <h2 class="section-title">7. Data Security</h2>
+
+      <p>
+        We aim to use reasonable technical and
+        organizational safeguards to protect information
+        processed by the service.
+      </p>
+
+      <ul>
+        <li>Access to operational systems should be restricted.</li>
+        <li>Bot credentials should be stored securely.</li>
+        <li>Database access should be limited to authorized systems.</li>
+        <li>Operational errors should be handled carefully.</li>
+      </ul>
+
+      <p>
+        However, no online service or electronic
+        transmission can be guaranteed to be completely
+        secure.
+      </p>
+
+      <p>
+        Users should protect their Telegram accounts
+        and avoid sharing confidential information.
+      </p>
+    </section>
+
+    <section id="rights">
+      <h2 class="section-title">8. Your Privacy Choices</h2>
+
+      <p>
+        You can control your participation in the
+        service using the available Bot commands.
+      </p>
+
+      <ul>
+        <li>
+          <strong>/stop:</strong>
+          End your current conversation or cancel
+          your matchmaking session.
+        </li>
+
+        <li>
+          <strong>/next:</strong>
+          Leave your current partner and search
+          for another match.
+        </li>
+
+        <li>
+          <strong>Block the Bot:</strong>
+          Stop interacting with the Bot through Telegram.
+        </li>
+      </ul>
+
+      <p>
+        You may also contact the operator to ask about
+        information associated with your Telegram User ID,
+        or to request correction or deletion where
+        applicable.
+      </p>
+
+      <p>
+        Requests may require account verification.
+        Certain information may need to be retained
+        where required by law or for legitimate
+        security purposes.
+      </p>
+    </section>
+
+    <section id="children">
+      <h2 class="section-title">9. Children's Privacy</h2>
+
+      <p>
+        Anonymous Relay Chat is not designed for children.
+        You must meet the minimum age required by
+        Telegram and the applicable laws in your country
+        to use the service.
+      </p>
+
+      <p>
+        We do not knowingly seek to collect personal
+        information from children who are not permitted
+        to use the service.
+      </p>
+
+      <p>
+        If you believe a child has provided personal
+        information through the Bot in violation of
+        applicable requirements, please contact us.
+      </p>
+    </section>
+
+    <section id="international">
+      <h2 class="section-title">10. International Users</h2>
+
+      <p>
+        Anonymous Relay Chat may be accessed by users
+        from different countries and regions.
+      </p>
+
+      <p>
+        Depending on the location of the Bot operator,
+        Telegram, and infrastructure providers,
+        information may be processed in countries
+        other than your country of residence.
+      </p>
+
+      <p>
+        Data protection laws and privacy rights vary
+        by jurisdiction. We aim to handle information
+        responsibly and in accordance with applicable
+        legal requirements.
+      </p>
+    </section>
+
+    <section id="telegram">
+      <h2 class="section-title">11. Telegram Platform</h2>
+
+      <p>
+        Anonymous Relay Chat operates using Telegram's
+        Bot API. Your interaction with Telegram is
+        separately governed by Telegram's own policies
+        and terms.
+      </p>
+
+      <p>
+        Please review:
+        <a href="https://telegram.org/privacy"
+           target="_blank"
+           rel="noopener noreferrer">
+          Telegram Privacy Policy
+        </a>.
+      </p>
+
+      <p>
+        We do not control Telegram's independent
+        processing of account information or its
+        platform infrastructure.
+      </p>
+    </section>
+
+    <section id="changes">
+      <h2 class="section-title">12. Changes to This Policy</h2>
+
+      <p>
+        We may revise this Privacy Policy as the Bot's
+        functionality, infrastructure, or legal
+        requirements change.
+      </p>
+
+      <p>
+        Updated versions will be published on this page
+        with a revised Last Updated date.
+      </p>
+
+      <p>
+        We encourage users to review this page
+        periodically.
+      </p>
+    </section>
+
+    <section id="contact">
+      <h2 class="section-title">13. Contact Us</h2>
+
+      <p>
+        If you have questions, privacy concerns, or
+        requests relating to this policy or information
+        processed by Anonymous Relay Chat, contact
+        the service operator.
+      </p>
+
+      <div class="contact-card">
+        <p>
+          <strong>Service:</strong>
+          Anonymous Relay Chat
+        </p>
+
+        <p>
+          <strong>Telegram Bot:</strong>
+          <a href="https://t.me/AnonymousRelayChatBot"
+             target="_blank"
+             rel="noopener noreferrer">
+            @AnonymousRelayChatBot
+          </a>
+        </p>
+
+        <p>
+          <strong>Operator:</strong>
+          Avinash Walton
+        </p>
+
+        <p>
+          <strong>Privacy Contact:</strong>
+          <a href="mailto:avinashwalton@gmail.com">
+            avinashwalton@gmail.com
+          </a>
+        </p>
+
+        <p>
+          <strong>Website:</strong>
+          <a href="https://linktr.ee/AvinashWalton"
+             target="_blank"
+             rel="noopener noreferrer">
+            Avinash Walton
+          </a>
+        </p>
+
+        <a class="telegram-button"
+           href="https://t.me/AnonymousRelayChatBot"
+           target="_blank"
+           rel="noopener noreferrer">
+          Open Telegram Bot ↗
+        </a>
+      </div>
+    </section>
+
+  </article>
+</main>
+
+<footer class="footer">
+  <span>
+    © <span id="year">2026</span>
+    Anonymous Relay Chat. All rights reserved.
+  </span>
+
+  <span>
+    Privacy Policy ·
+    <a href="https://t.me/AnonymousRelayChatBot">
+      @AnonymousRelayChatBot
+    </a>
+  </span>
+</footer>
+
+<button
+  class="back-top"
+  id="backTop"
+  type="button"
+  aria-label="Back to top">
+  ↑
+</button>
+
+<script>
+  // Automatically update the copyright year.
+  document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+  // Back-to-top functionality.
+  const backTop = document.getElementById("backTop");
+
+  window.addEventListener("scroll", () => {
+    backTop.classList.toggle(
+      "visible",
+      window.scrollY > 450
+    );
+  }, { passive: true });
+
+  backTop.addEventListener("click", () => {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
     });
-    backTop.addEventListener("click", () => {
-      window.scrollTo({ top: 0, behavior: "smooth" });
-    });
+  });
 
-    // Highlight the section currently visible on screen.
-    const sections = document.querySelectorAll("article section");
-    const navLinks = document.querySelectorAll("#policy-nav a");
-    if ("IntersectionObserver" in window) {
-      const observer = new IntersectionObserver((entries) => {
+  // Highlight the currently visible policy section.
+  const sections = document.querySelectorAll(
+    "article section"
+  );
+
+  const navLinks = document.querySelectorAll(
+    "#policy-nav a"
+  );
+
+  if ("IntersectionObserver" in window) {
+    const observer = new IntersectionObserver(
+      (entries) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
             navLinks.forEach((link) => {
               link.classList.toggle(
                 "active",
-                link.getAttribute("href") === `#${entry.target.id}`
+                link.getAttribute("href") ===
+                "#" + entry.target.id
               );
             });
           }
         });
-      }, { rootMargin: "-15% 0px -70% 0px" });
-      sections.forEach((section) => observer.observe(section));
-    }
-  </script>
+      },
+      {
+        rootMargin: "-15% 0px -70% 0px"
+      }
+    );
+
+    sections.forEach((section) => {
+      observer.observe(section);
+    });
+  }
+</script>
+
 </body>
 </html>
